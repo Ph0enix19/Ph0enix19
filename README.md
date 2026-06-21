@@ -72,6 +72,10 @@ I'm looking for internship or junior opportunities in frontend engineering, full
   <a href="https://github.com/Ph0enix19">
     <img src="https://img.shields.io/badge/GitHub-Ph0enix19-111827?style=for-the-badge&logo=github" alt="GitHub">
   </a>
-  <img src="https://img.shields.io/badge/LinkedIn-TODO:%20clarify-0a66c2?style=for-the-badge&logo=linkedin" alt="LinkedIn TODO">
-  <img src="https://img.shields.io/badge/Email-TODO:%20clarify-ea4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email TODO">
+  <a href ="https://www.linkedin.com/in/mohamed-hemdan-safaan/">
+  <img src="https://img.shields.io/badge/LinkedIn-0a66c2?style=for-the-badge&logo=linkedin" alt="LinkedIn">
+     </a>
+  <a href ="mohamedhemdansafaan@gmail.com">
+  <img src="https://img.shields.io/badge/Email-ea4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email">
+  </a>
 </p>
