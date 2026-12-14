@@ -1,81 +1,34 @@
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:6366f1,55:8b5cf6,100:f43f5e&height=210&section=header&text=Hello,%20I'm%20Mohamed!&fontSize=52&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Computer%20Engineering%20Student%20%C2%B7%20AI%20/%20Full-Stack%20Builder&descSize=18&descAlignY=57" alt="Hello, I'm Mohamed">
-</p>
+# Mohamed Hemdan Safaan
 
-<p align="center">
-  <a href="https://github.com/Ph0enix19">
-    <img src="https://img.shields.io/badge/GitHub-Ph0enix19-111827?style=for-the-badge&logo=github" alt="GitHub profile">
-  </a>
-  <img src="https://img.shields.io/badge/UMHackathon-2026%20Winner-f59e0b?style=for-the-badge" alt="UMHackathon 2026 winner">
-  <img src="https://img.shields.io/badge/Focus-AI%20%2F%20Full--Stack-2563eb?style=for-the-badge" alt="AI and full-stack focus">
-  <img src="https://img.shields.io/badge/Curious-CMOS%20%2F%20VLSI-7c3aed?style=for-the-badge" alt="CMOS and VLSI curious">
-</p>
+Final-year B.Eng. (Hons) Computer Engineering student at Asia Pacific University of Technology & Innovation (APU), Kuala Lumpur (expected graduation 2027). President of APU's Center for Research & Development of IoT and former Software Engineering Intern at Etiqa (Maybank Group).
 
-I'm a third-year Computer Engineering student at Asia Pacific University of Technology & Innovation in Malaysia. I build AI and full-stack projects across backend AI systems, frontend interfaces, computer vision workflows, and practical ML prototypes. I am software-focused, with a secondary interest in semiconductors, CMOS/VLSI, and analog/mixed-signal design.
+I build full-stack web applications, backend APIs, applied AI systems with deterministic guardrails, and embedded computer-vision prototypes.
 
-## About Me
+## Experience highlights
 
-- Egyptian international student studying Computer Engineering in Malaysia.
-- Main focus: AI/ML, full-stack development, computer vision, backend AI systems, and frontend engineering.
-- UMHackathon 2026 winner with [Komplain.AI](https://github.com/Ph0enix19/Komplain.AI), an AI-powered complaints platform.
-- Currently sharpening full-stack skills through the Scrimba Full-Stack Development path.
-- Secondary hardware interest: LTspice, Cadence Virtuoso, CMOS/VLSI fundamentals, and analog/mixed-signal design concepts.
+- **Software Engineering Intern, Etiqa (Maybank Group)** (Jun 2026 to Nov 2026): Built a multi-step regional motor claim journey in React, TypeScript, and Zustand using mock-first delivery; extended an internal API standards gate (OpenAPI, GitHub Actions) with C# and Java code extractors and 11 OpenTelemetry W3C trace-context rules; containerized a multi-tenant .NET 8 service on local Kubernetes with a 1,400-line AKS migration playbook; supported Azure cloud migration proposals and automation. Selected for IT Townhall award recognition (Nov 2026).
+- **President and former Research Assistant, Center for Research & Development of IoT, APU** (Oct 2023 to Present): Lead 25+ student engineers across AI, embedded systems, and software tracks; built IoT sensor pipelines, dashboards, and edge ML/RAG prototypes.
 
-## Programming Languages & Platforms
+## Featured projects
 
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=python,js,ts,html,css,react,nextjs,vite,tailwind,nodejs,express,flask,fastapi,postgres,docker,git,github,postman&perline=9" alt="Programming languages and platforms">
-</p>
+| Project | Domain | Summary and links |
+| --- | --- | --- |
+| [BuildGood-Hackathon](https://github.com/Ph0enix19/BuildGood-Hackathon) (Barakah Scan) | Full-Stack, AI Verification, Security | Exact-pack grocery evidence cards with camera barcode scan, Postgres job deduplication, Tavily and Gemini extraction with deterministic citation validation, RFC 8785 and Ed25519 signed revisions, and a zero-network offline verifier. [Live app](https://buildgood-eight.vercel.app) |
+| [Komplain.AI](https://github.com/Ph0enix19/Komplain.AI) | Multi-Agent AI, FastAPI, React | UMHackathon 2026 4th Runner-Up (272 teams). Async six-agent complaint resolution pipeline with Z.ai to Groq failover, vision evidence checks, bilingual EN/BM/Manglish drafts, 55 pytest tests, and 3 blocking CI gates. [Live demo](https://komplain-test-xi2r.vercel.app/) |
+| [TokenLedger](https://github.com/Ph0enix19/TokenLedger) | AI Infrastructure, LLM Gateway | Governed FastAPI LLM gateway with PII and secret blocking, heuristic model routing, PostgreSQL/pgvector semantic caching, streamable HTTP MCP tool context, MYR cost tracking, and a Next.js observability dashboard. |
+| [InsureIQ](https://github.com/Ph0enix19/InsureIQ) | Full-Stack ML, Decision Support | Three-tier insurance claims workflow pairing a Flask TF-IDF and Naive Bayes classifier with a Node/Express gateway, Groq Llama 3.3 risk extraction, and a React operator dashboard. |
+| [Global-Treasury-Agent](https://github.com/Ph0enix19/Global-Treasury-Agent) (Treasurer.ai) | FinTech, Reconciliation | AI Marathon 2026 team submission pairing LLM document extraction with a deterministic Python FX, fee, and reconciliation audit engine. [Live demo](https://global-treasury-agent.vercel.app) |
 
-<p align="center">
-  <img src="https://img.shields.io/badge/scikit--learn-ML-f7931e?style=flat-square&logo=scikitlearn&logoColor=white" alt="scikit-learn">
-  <img src="https://img.shields.io/badge/Groq-LLM%20APIs-f55036?style=flat-square" alt="Groq LLM APIs">
-  <img src="https://img.shields.io/badge/OpenAI--compatible-LLM%20APIs-412991?style=flat-square" alt="OpenAI-compatible LLM APIs">
-  <img src="https://img.shields.io/badge/LTspice-Circuit%20Simulation-005b96?style=flat-square" alt="LTspice">
-  <img src="https://img.shields.io/badge/Cadence%20Virtuoso-EDA-8a1538?style=flat-square" alt="Cadence Virtuoso">
-</p>
+## Core stack
 
-## Featured Projects
+- **Languages:** Python, TypeScript, JavaScript, SQL, C#, Java, C, MATLAB, VHDL
+- **Backend and Web:** FastAPI, Next.js, React, Node.js, Express, Flask, .NET 8, Pydantic, Zustand, PostgreSQL, pgvector, Supabase, OpenAPI
+- **Applied AI and ML:** Multi-Agent Pipelines, RAG, MCP, LLM Routing and Evaluation, scikit-learn, TensorFlow, YOLO, OpenCV, Vision-Language Models
+- **Cloud, DevOps, and Observability:** Docker, Kubernetes, Kustomize, Azure, GitHub Actions CI, OpenTelemetry (W3C Trace Context), Linux, nginx, pytest, Ruff
+- **Embedded and Hardware:** NVIDIA Jetson, Raspberry Pi, Intel RealSense, Cadence Virtuoso, LTspice, CMOS/VLSI Design, VHDL
 
-| Project | Focus | What it shows |
-|---|---|---|
-| [Komplain.AI](https://github.com/Ph0enix19/Komplain.AI) | AI support workflow | UMHackathon 2026 winning complaint-resolution MVP with FastAPI, static React, LLM agents, optional visual evidence, bilingual response drafts, and human review. |
-| [TokenLedger](https://github.com/Ph0enix19/TokenLedger) | AI infrastructure | Gateway prototype with FastAPI, Next.js, Postgres/pgvector, PII checks, audit logs, semantic cache hooks, and MCP tool context. |
-| [InsureIQ](https://github.com/Ph0enix19/InsureIQ) | ML decision support | Insurance claims prototype using React, Express, Flask, scikit-learn classification, and Groq-powered risk analysis. |
-| [Twitter-Clone](https://github.com/Ph0enix19/Twitter-Clone) | Frontend fundamentals | Scrimba vanilla JavaScript project with feed rendering, likes, retweets, replies, and browser-side state. |
+## Contact
 
-## What I'm Working On
-
-- Building clearer, better-documented AI and full-stack portfolio projects.
-- Improving AI app architecture around model routing, audit logs, cost tracking, tool context, and human-in-the-loop workflows.
-- Practicing frontend engineering through polished UI flows, dashboards, and state-driven interfaces.
-- Keeping my Computer Engineering foundation visible through VLSI and semiconductor curiosity.
-
-## What I'm Looking For
-
-I'm looking for internship or junior opportunities in frontend engineering, full-stack development, AI application engineering, or backend AI infrastructure. I especially enjoy projects where software, data, and real user workflows come together.
-
-## GitHub Stats
-
-<p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=Ph0enix19&show_icons=true&hide_border=true&theme=tokyonight" alt="Mohamed's GitHub stats">
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Ph0enix19&layout=compact&hide_border=true&theme=tokyonight" alt="Top languages">
-</p>
-
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Ph0enix19&theme=tokyo-night&hide_border=true&area=true" alt="Mohamed's contribution graph">
-</p>
-
-## Get In Touch
-
-<p align="center">
-  <a href="https://github.com/Ph0enix19">
-    <img src="https://img.shields.io/badge/GitHub-Ph0enix19-111827?style=for-the-badge&logo=github" alt="GitHub">
-  </a>
-  <a href ="https://www.linkedin.com/in/mohamed-hemdan-safaan/">
-  <img src="https://img.shields.io/badge/LinkedIn-0a66c2?style=for-the-badge&logo=linkedin" alt="LinkedIn">
-     </a>
-  <a href ="mohamedhemdansafaan@gmail.com">
-  <img src="https://img.shields.io/badge/Email-ea4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email">
-  </a>
-</p>
+- Email: [mohamedhemdansafaan@gmail.com](mailto:mohamedhemdansafaan@gmail.com)
+- LinkedIn: [linkedin.com/in/mohamed-hemdan-safaan](https://www.linkedin.com/in/mohamed-hemdan-safaan/)
+- Portfolio: [portfolio-beta-five-19.vercel.app](https://portfolio-beta-five-19.vercel.app)
