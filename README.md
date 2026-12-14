@@ -6,7 +6,7 @@ I build full-stack web applications, backend APIs, applied AI systems with deter
 
 ## Experience highlights
 
-- **Software Engineering Intern, Etiqa (Maybank Group)** (Jun 2026 to Nov 2026): Built a multi-step regional motor claim journey in React, TypeScript, and Zustand using mock-first delivery; extended an internal API standards gate (OpenAPI, GitHub Actions) with C# and Java code extractors and 11 OpenTelemetry W3C trace-context rules; containerized a multi-tenant .NET 8 service on local Kubernetes with a 1,400-line AKS migration playbook; supported Azure cloud migration proposals and automation. Selected for IT Townhall award recognition (Nov 2026).
+- **Software Engineering Intern, Etiqa (Maybank Group)** (Jun 2026 to Nov 2026): Built a multi-step regional motor claim journey in React, TypeScript, and Zustand using mock-first delivery; extended an internal API standards gate (OpenAPI, GitHub Actions) with C# and Java code extractors and 11 OpenTelemetry W3C trace-context rules; containerized a multi-tenant .NET 8 service on local Kubernetes with a 1,400-line AKS migration playbook; supported Azure cloud migration proposals and automation. Presented end-to-end OpenTelemetry tracing as a Center of Excellence (CoE) Knowledge Sharer and won the Q3 2026 IT Townhall Rising Talent Award (Intern).
 - **President and former Research Assistant, Center for Research & Development of IoT, APU** (Oct 2023 to Present): Lead 25+ student engineers across AI, embedded systems, and software tracks; built IoT sensor pipelines, dashboards, and edge ML/RAG prototypes.
 
 ## Featured projects
