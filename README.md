@@ -1,7 +1,7 @@
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/banner-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="./assets/banner-light.svg" />
-  <img alt="Mohamed Hemdan Safaan, Computer Engineering, Applied AI, and Full-Stack Systems" src="./assets/banner-dark.svg" width="100%" />
+  <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="assets/banner-light.svg" />
+  <img alt="Mohamed Safaan, Computer Engineering, Applied AI, and Full-Stack Systems" src="assets/banner-dark.svg" width="100%" />
 </picture>
 
 <br />
@@ -13,9 +13,9 @@
 <br />
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/stack-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="./assets/stack-light.svg" />
-  <img alt="Core stack: Python, TypeScript, React, Next.js, FastAPI, .NET 8, PostgreSQL, Docker, Kubernetes, NVIDIA Jetson" src="./assets/stack-dark.svg" width="100%" />
+  <source media="(prefers-color-scheme: dark)" srcset="assets/stack-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="assets/stack-light.svg" />
+  <img alt="Core stack: Python, TypeScript, React, Next.js, FastAPI, .NET 8, PostgreSQL, Docker, Kubernetes, NVIDIA Jetson" src="assets/stack-dark.svg" width="100%" />
 </picture>
 
 ### Selected builds
@@ -29,14 +29,6 @@
 
 Also public: **[Treasurer.ai](https://github.com/Ph0enix19/Global-Treasury-Agent)** (AI Marathon 2026 reconciliation · [Live demo](https://global-treasury-agent.vercel.app)).
 
-<br />
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Ph0enix19/Ph0enix19/output/github-contribution-grid-snake-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Ph0enix19/Ph0enix19/output/github-contribution-grid-snake.svg" />
-  <img alt="GitHub contribution snake" src="https://raw.githubusercontent.com/Ph0enix19/Ph0enix19/output/github-contribution-grid-snake-dark.svg" width="100%" />
-</picture>
-
 <p align="center">
   <a href="https://portfolio-beta-five-19.vercel.app">Portfolio</a>
   &nbsp;&middot;&nbsp;
@@ -46,7 +38,7 @@ Also public: **[Treasurer.ai](https://github.com/Ph0enix19/Global-Treasury-Agent
 </p>
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/footer-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="./assets/footer-light.svg" />
-  <img alt="Kuala Lumpur, Old Trafford, and Z-Drive footer" src="./assets/footer-dark.svg" width="100%" />
+  <source media="(prefers-color-scheme: dark)" srcset="assets/footer-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="assets/footer-light.svg" />
+  <img alt="Kuala Lumpur, Old Trafford, and Z-Drive footer" src="assets/footer-dark.svg" width="100%" />
 </picture>
