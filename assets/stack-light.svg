@@ -1,0 +1,92 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 50" width="880" height="50" fill="none" role="img" aria-label="Core stack: Python, TypeScript, React, Next.js, FastAPI, .NET 8, PostgreSQL, Docker, Kubernetes, NVIDIA Jetson">
+  <!-- 10 crisp vector brand tiles (Light theme) -->
+  <g transform="translate(0, 5)">
+    <rect width="78" height="40" rx="8" fill="#FFFFFF" stroke="#E4E5E9"/>
+    <g transform="translate(10, 10) scale(0.83)">
+      <path d="M11.9 2C7.4 2 7.7 4 7.7 4v2.1h4.3v.6H6s-3-.3-3 4.3 2.6 4.4 2.6 4.4h1.6v-2.2s-.1-2.6 2.6-2.6h4.4s2.5 0 2.5-2.4V4.5S17.1 2 11.9 2Zm-2.4 1.5a.8.8 0 1 1 0 1.6.8.8 0 0 1 0-1.6Z" fill="#3776AB"/>
+      <path d="M12.1 22c4.5 0 4.2-2 4.2-2v-2.1H12v-.6h6s3 .3 3-4.3-2.6-4.4-2.6-4.4h-1.6v2.2s.1 2.6-2.6 2.6H9.8s-2.5 0-2.5 2.4v3.7S6.9 22 12.1 22Zm2.4-1.5a.8.8 0 1 1 0-1.6.8.8 0 0 1 0 1.6Z" fill="#FFD43B"/>
+    </g>
+    <text x="34" y="24" fill="#111317" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="11" font-weight="500">Python</text>
+  </g>
+  <g transform="translate(86, 5)">
+    <rect width="94" height="40" rx="8" fill="#FFFFFF" stroke="#E4E5E9"/>
+    <g transform="translate(10, 10) scale(0.83)">
+      <rect x="2" y="2" width="20" height="20" rx="3" fill="#3178C6"/>
+      <path d="M12.8 11.5h-2.2v6.7H8.8v-6.7H6.6V10h6.2v1.5Zm1.4 5.1c.6.4 1.4.6 2.2.6.9 0 1.5-.3 1.5-.9 0-.5-.4-.8-1.5-1.1-1.5-.4-2.4-1-2.4-2.3 0-1.4 1.2-2.3 3-2.3.9 0 1.7.2 2.2.5l-.5 1.4c-.5-.3-1.1-.5-1.7-.5-.8 0-1.3.3-1.3.8 0 .5.4.7 1.6 1.1 1.5.4 2.3 1.1 2.3 2.3 0 1.4-1.1 2.4-3.3 2.4-1 0-2-.3-2.6-.7l.5-1.3Z" fill="#FFF"/>
+    </g>
+    <text x="34" y="24" fill="#111317" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="11" font-weight="500">TypeScript</text>
+  </g>
+  <g transform="translate(188, 5)">
+    <rect width="74" height="40" rx="8" fill="#FFFFFF" stroke="#E4E5E9"/>
+    <g transform="translate(10, 10) scale(0.83)">
+      <circle cx="12" cy="12" r="2.1" fill="#087EA4"/>
+      <ellipse cx="12" cy="12" rx="9.5" ry="3.8" stroke="#087EA4" stroke-width="1.4"/>
+      <ellipse cx="12" cy="12" rx="9.5" ry="3.8" transform="rotate(60 12 12)" stroke="#087EA4" stroke-width="1.4"/>
+      <ellipse cx="12" cy="12" rx="9.5" ry="3.8" transform="rotate(120 12 12)" stroke="#087EA4" stroke-width="1.4"/>
+    </g>
+    <text x="34" y="24" fill="#111317" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="11" font-weight="500">React</text>
+  </g>
+  <g transform="translate(270, 5)">
+    <rect width="80" height="40" rx="8" fill="#FFFFFF" stroke="#E4E5E9"/>
+    <g transform="translate(10, 10) scale(0.83)">
+      <circle cx="12" cy="12" r="10" fill="#111317"/>
+      <path d="M8.5 16.5V7.8l7.8 10.2M15.5 7.8v5.6" stroke="#FFF" stroke-width="1.7" stroke-linecap="round"/>
+    </g>
+    <text x="34" y="24" fill="#111317" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="11" font-weight="500">Next.js</text>
+  </g>
+  <g transform="translate(358, 5)">
+    <rect width="82" height="40" rx="8" fill="#FFFFFF" stroke="#E4E5E9"/>
+    <g transform="translate(10, 10) scale(0.83)">
+      <circle cx="12" cy="12" r="10" fill="#009688"/>
+      <path d="M12.8 5.5 7.5 13h4.2l-.6 5.5 5.4-7.5h-4.2l.5-5.5Z" fill="#FFF"/>
+    </g>
+    <text x="34" y="24" fill="#111317" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="11" font-weight="500">FastAPI</text>
+  </g>
+  <g transform="translate(448, 5)">
+    <rect width="78" height="40" rx="8" fill="#FFFFFF" stroke="#E4E5E9"/>
+    <g transform="translate(10, 10) scale(0.83)">
+      <rect x="2" y="2" width="20" height="20" rx="4" fill="#512BD4"/>
+      <text x="12" y="15" text-anchor="middle" fill="#FFF" font-family="ui-monospace, monospace" font-size="6.8" font-weight="700">.NET</text>
+    </g>
+    <text x="34" y="24" fill="#111317" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="11" font-weight="500">.NET 8</text>
+  </g>
+  <g transform="translate(534, 5)">
+    <rect width="88" height="40" rx="8" fill="#FFFFFF" stroke="#E4E5E9"/>
+    <g transform="translate(10, 10) scale(0.83)">
+      <path d="M12 3C7.8 3 5 5.8 5 9.8c0 3.3 1.7 5.7 4 7v3.2c0 .8.7 1.3 1.5 1l1.5-.6 1.5.6c.8.3 1.5-.2 1.5-1v-3.2c2.3-1.3 4-3.7 4-7C19 5.8 16.2 3 12 3Z" fill="#336791"/>
+      <circle cx="9.6" cy="9.2" r="1" fill="#FFF"/>
+      <circle cx="14.4" cy="9.2" r="1" fill="#FFF"/>
+    </g>
+    <text x="34" y="24" fill="#111317" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="11" font-weight="500">Postgres</text>
+  </g>
+  <g transform="translate(630, 5)">
+    <rect width="80" height="40" rx="8" fill="#FFFFFF" stroke="#E4E5E9"/>
+    <g transform="translate(10, 10) scale(0.83)" fill="#2496ED">
+      <rect x="4" y="10" width="2.6" height="2.4" rx=".4"/>
+      <rect x="7.3" y="10" width="2.6" height="2.4" rx=".4"/>
+      <rect x="10.6" y="10" width="2.6" height="2.4" rx=".4"/>
+      <rect x="13.9" y="10" width="2.6" height="2.4" rx=".4"/>
+      <rect x="7.3" y="7" width="2.6" height="2.4" rx=".4"/>
+      <rect x="10.6" y="7" width="2.6" height="2.4" rx=".4"/>
+      <path d="M2.5 13.4h16.6c1.1 0 1.8-.8 2.2-1.7.8.4 1.3 1.2 1.1 2.2-.3 1.3-1.5 1.9-2.7 1.9-.9 2.7-3.6 4.4-7.8 4.4-5.1 0-8.6-2.4-9.4-6.8Z"/>
+    </g>
+    <text x="34" y="24" fill="#111317" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="11" font-weight="500">Docker</text>
+  </g>
+  <g transform="translate(718, 5)">
+    <rect width="70" height="40" rx="8" fill="#FFFFFF" stroke="#E4E5E9"/>
+    <g transform="translate(10, 10) scale(0.83)">
+      <polygon points="12,2 20.5,6.8 20.5,17.2 12,22 3.5,17.2 3.5,6.8" fill="#326CE5"/>
+      <circle cx="12" cy="12" r="3.4" stroke="#FFF" stroke-width="1.5"/>
+    </g>
+    <text x="35" y="24" fill="#111317" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="11" font-weight="500">K8s</text>
+  </g>
+  <g transform="translate(796, 5)">
+    <rect width="84" height="40" rx="8" fill="#FFFFFF" stroke="#E4E5E9"/>
+    <g transform="translate(10, 10) scale(0.83)">
+      <rect x="2" y="2" width="20" height="20" rx="4" fill="#76B900"/>
+      <path d="M5.5 12c2-3.4 5.5-5 8.8-3.8 2.2.8 3.6 2.5 4.2 3.8-.7 1.4-2.1 3.1-4.3 3.9-3.2 1.1-6.6-.4-8.7-3.9Z" stroke="#FFF" stroke-width="1.6"/>
+      <circle cx="12.5" cy="12" r="2" fill="#FFF"/>
+    </g>
+    <text x="35" y="24" fill="#111317" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="11" font-weight="500">Jetson</text>
+  </g>
+</svg>
